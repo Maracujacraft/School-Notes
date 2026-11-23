@@ -1,0 +1,18 @@
+# Hatalmi konfliktusok a 17. században
+- **Bocskai szabadságharc**
+- Erdélyi fejedelmek belpolitikai szabadsága
+- **1591-1606**: Oszmán Birodalom, Habsburg Birodalom
+	- Oszmán engedéllyel Erdély is részt vesz
+	- Kiürül a Habsburg Birodalom kincstára
+	- **Felségárulási perek magyar főnemesek ellen**
+		- Nagy földbirtokos protestánsok ellen
+	- Megállítja a vallási kéréseket
+- Bocskai Istvánt le akarják tartóztatni
+	- Hajdúk → letartóztatás
+		- Meggyőzi a hajdúkat, hogy segítsenek neki
+		- Hajdúk katonai segítségével elindul a Bocskai szabadságharc
+- **1606**: bécsi-béke: *Habsburg-Bocskai*
+- Szultán koronát küld Bocskainak ***Ajándék***
+- **1606**: Bocskai politikai végrendelete
+	- Csak akkor egyesíti a 3 országrészt, ha magyar az uralkodó
+- Szabad vallásgyakorlás bécsi béke által *nemeseknek, polgároknak, végvári vitézeknek*

@@ -193,3 +193,18 @@
 		- Vallás
 		- Vagyon
 		- Etnikum
+- Báthory István (**1571 - 1586**)
+	- Erdélyi fejedelem + Lengyel király
+- **1568**: tordai vallásbéke
+	- János Zsigmond, Dávid Ferenc → **unitárius**
+	- Vallás + lelkiismereti szabadság
+		- → bevett vallások:
+			- Katolikus
+			- Református
+			- Unitárius
+			- Evangélikus
+		- Tűrt:
+			- Zsidó
+			- Ortodox
+			- Anabaptista
+			- Szombatosok

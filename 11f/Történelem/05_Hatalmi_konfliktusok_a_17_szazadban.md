@@ -16,3 +16,18 @@
 - **1606**: Bocskai politikai végrendelete
 	- Csak akkor egyesíti a 3 országrészt, ha magyar az uralkodó
 - Szabad vallásgyakorlás bécsi béke által *nemeseknek, polgároknak, végvári vitézeknek*
+## Bethlen Gábor fejedelemsége - ***1613-1629***
+- **Erdély aranykora**:
+	- Diplomácia
+	- Kultúra
+	- Gazdaság *Növeli a jövedelmeket (pl. adók)*
+		- Visszaveszi a fejedelmi birtokokat
+		- Monopóliumokat vezet be
+			- Kereskedelem: exportcikk
+				- Viasz, só, marha, bőr
+		- **Regálé**
+		- **Merkantilizmus**: *iparfejlesztés*
+			- Bányászat
+			- Magyar vármegyék ipara
+- Külpolitikailag az oszmánok határozzák
+- Belpolitikailag önálló

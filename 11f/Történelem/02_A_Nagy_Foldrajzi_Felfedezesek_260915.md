@@ -1,5 +1,6 @@
 # Nagy Földrajzi Felfedezések
-## Előzmények - ￼￼Munkaerő￼￼: Népességnövekedés, bérlők alkalmazása
+## Előzmények 
+- **Munkaerő** Népességnövekedés, bérlők alkalmazása
 - **Koraújkor:** *1492, Amerika felfedezése*
 - 16. század elején ~80 millió fő
 - **1500**: A népesség gyors növekedésnek indul

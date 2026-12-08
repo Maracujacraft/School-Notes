@@ -1,0 +1,86 @@
+# 17. Századi Magyarország egyesítése
+- **Cél**: Az ország egyesítése
+	- Rendi jogok
+	- Szabad vallásgyakorlás
+## Koncepciók
+1. **Habsburg Birodalom fennhatósága** *Labancok*
+	- Katolikus főnemesek
+	- Török kiüldözése Habsburg segítséggel
+2. **Oszmán fennhatósága** *Kurucok*
+	- Protestánsok
+	- köznemesek
+	- + Erdély támogatása
+- **1606**: Bécsi béke
+- Zsitvatoroki béke (*status quo*)
+- Cél:
+	- Török kiűzése (rend)
+	- Kétfrontos háború elkerülése
+- **I. Lipót** (**1658-1705**)
+## Zrínyi Miklós
+- **Költő, hadvezér, politikus**
+- **Szigeti veszedelem**
+- Hadtudomány: 
+	- Az török áfium ellen való orvosság
+	- A vitéz hadnagy
+	- Tábori kis tracta
+- Állandó hadseregre van szükség
+- Katolikus főúr
+- Horvát és szlavón bán
+- 1664: téli hadjárat
+	- Eszeki híd felégetése
+	- Az uralkodó nem őt nevezi ki nádornak
+		- Nem tetszett I. Lípótnak, hogy csak a törökökkel foglalkozott
+- Montecuccoli: császári tábornok
+- **1664**: vasvári béke *Habsburg Lípót status quo*
+	- Rendek elégedetlenek
+	- Összeesküvés Lipót ellen
+- Zrínyi meghal vadászbalesetben *1664*
+### Főnemesi összeesküvés - 1670
+- Wesselényi Ferenc (nádor)
+	- Természetes halállal meghal
+- Nádasdy Ferenc
+- Frangepán Ferenc
+- I. Rákóczi Ferenc
+- Zrínyi Péter (Horvát bán)
+- Fej és jószágveszéssel sújtotta őket
+- Rákóczi életben marad
+- I. Lipót reakciója az összeesküvésre abszolutizmus (1671-1681)
+## Thököly Imre
+- Thököly felkelés
+- 4 darabra szakad az ország *(+ Thököly Imre Fejedelemsége)*
+- Sikeres felkelés *(Önálló török vazallus)*
+- Lipót országgyűlést hív *(abszolutizmus vége)*, megállapodik a rendekkel *(labancok)*
+## Török kiűzése Magyarországról
+- **1683-1699**
+- **Oka**: törökök rossz helyzetértékelése *(török támadás, mivel "a Habsburgok gyengék")*
+- **1683**: Bécs ostroma
+- Törökök majdnem elfoglalják Bécset
+- **Szobieski János és a lengyel lovasság:** Bécs segítségére jönnek és leverik a törököket
+- **1683:** Lengyel és Császári hadsereg Párkánynál megint leveri a törököket *(elfoglalják Esztergomot, megnyílik az út Buda felé)*
+- Lipót hajlik a békére a törökkel
+- **XI. Ince**: keresztes hadjárat a török ellen *(pápa)*
+- **Szent Liga**: törökök elleni szövetség *(Habsburgok, Lengyelek, Velence)*
+	- Más országok pénzt küldenek
+- 10 éves Habsburg-Francia béke *(pápai nyomásra)*
+- **1684**: Thökölyt elfogják a törökök és felajánlják a Habsburgoknak békéért *(nem sikerül)*
+- Thököly fejedelemsége összeomlik, törökök visszafoglalják *(kivéve 1 várat, Zrínyi Ilona által védett Munkács várát)*
+- **1686:** Buda ostroma
+	- Habsburgok által, sikeres
+	- Lotharingiai Károly
+	- Miksa Emánuel
+	- Visszafoglaló háborúk: van magyar részvétel, de elenyésző
+- **1687**: Nagyharsányi csata *Fordított mohács*
+	- Keresztény győzelem
+- **Hegemónia**:
+	- Legerősebb hatalom
+	- Franciaország ← → Habsburg Birodalom
+	- Felborul az erőegyensúly
+- XIV. Lajos megszegi a békét → 2 frontos háború
+	- Lipót nyugati hadszíntérre koncentrál
+- **1697**: Zentai csata
+	- Szapolyai Jenő vezetésével döntő keresztény győzelmet aratnak
+- **1699**: Karlócai béke
+	- Visszafoglaló
+	- Magyarország területi egysége nem áll helyre → *Magyar részről sérelem*
+		- Temesköz oszmán fennhatóság alatt marad
+	- ***Status quo***

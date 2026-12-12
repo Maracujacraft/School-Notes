@@ -35,4 +35,30 @@
 - **Cél**: Érdekegyesítés (Különböző rétegek érdekeit)
 - Szabadságharc sorsa nem itthon, dől el, hanem a nemzetközi helyzet határozza meg
 	- Spanyol örökösödési háború *1701-1714*
-	- 
+
+### Pozsonyi országgyűlés (1687)
+- Lemondanak a rendek az ellenállási záradékról
+- Lemondtak a szabad királyválasztás jogáról
+## Spanyol trón
+- egyik oldal:
+	- I. Lipót
+	- Habsburgok
+	- NRCS államai → bajorok
+	- **Labancok** → reguláris, kevesebben
+- Másik oldal:
+	- Franciaország
+	- Spanyolország
+	- Rákóczi szövetségest keres XIV. Lajosnál
+	- **Kurucok**
+		- Irreguláris hadsereg
+		- Többen vannak
+		- Alacsony harcérték
+- **1705**: Ország nagy része Rákóczi fennhatósága alá kerül
+- Várak a labancok kezén maradnak
+- **Cél**: 
+	- Rendi jogok visszaállítása
+	- Erdélyi fejedelemség függetlenségének visszaállítása
+- **1700-1714**: Spanyol örökösödési háború
+	- **1704** → Höchstadt (francia vereség)
+		- Mezei csata
+- Kuruc országgyűlés *Országos gyűlés*

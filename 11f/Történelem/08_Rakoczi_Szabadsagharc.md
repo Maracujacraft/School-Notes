@@ -62,3 +62,39 @@
 	- **1704** → Höchstadt (francia vereség)
 		- Mezei csata
 - Kuruc országgyűlés *Országos gyűlés*
+- **1703-1711**:
+	- Általános társadalmi elégedetlenség
+	- I. Lipót
+	- Külpolitikai meghatározottság (spanyol örökösödési háború)
+		- Franciák <-> Habsburgok
+			- 2 frontos háború
+	- Kurucok létszámfölénye, irreguláris
+	- 1705-ig Kuruc győzelmek
+## Belpolitikai viszonyok
+- **1704**: Rákóczi Erdély fejedelme lesz
+- **1705**: Széchenyi országgyűlésen vezérlő fejedelemmé választják
+- Perszonálunió Erdély és Magyarország között *Kuruc állam*
+	- **Rendi konföderáció** (rendek által vezetett államszövetség)
+- **1705**: I. József kerül a trónra (***1705-1711***)
+- **1711**: III. Károly (*Kurucokkal béke*)
+- **1707**: Ónodi országgyűlés → Belső ellentétek
+	- Habsburg ház trónfosztása
+- **1708**: Sárospataki országgyűlés → Hajdúszabadság (jobbágyok, végvári vitézek)
+- **1711**: III: Károly: szatmári béke → nemesi adózás
+- **Károlyi Sándor** békét köt!
+	- **Kompromisszum**
+- **Szatmári béke**:
+	- **Teljesített igéretek**
+		- Rendi jogok (országgyűlés, nádor)
+		- Protestáns vallások szabad gyakorlása
+		- Új szerzeményi Bizottság megszüntetése
+	- **Nem teljesített**:
+		- Erdély nem egyesül
+		- Nincs szabad királyválasztás
+		- Ellenállási záradék
+		- Magyarország a Habsburg Birodalom része, de önállóan nő *fejlődési lehetőségek*
+### III. Károly
+- Nincs fiú örökös, de van több lánya
+- Nőági örökösödés elfogadtatása *Pragmatica sanctio*
+	- **Mária Terézia**: ***1740-1780***
+	- 
